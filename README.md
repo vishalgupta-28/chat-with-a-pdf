@@ -4,11 +4,11 @@ A TypeScript application that allows you to chat with PDF documents using Google
 
 ## Features
 
-- 📄 Parse PDF files and extract text content
-- 🤖 Interactive chat interface with Gemini 2.0 Flash
-- 💬 Continuous conversation about PDF content
-- 🔧 Command-line interface with custom prompts
-- 🔐 Secure API key management with environment variables
+- Parse PDF files and extract text content
+- Interactive chat interface with Gemini 2.0 Flash
+- Continuous conversation about PDF content
+- Command-line interface with custom prompts
+- Secure API key management with environment variables
 
 ## Prerequisites
 
